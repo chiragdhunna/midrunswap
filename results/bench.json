@@ -1,0 +1,99 @@
+{
+  "paused_runs_per_upgrade": 60,
+  "upgrades": {
+    "extra step": {
+      "what": "A fraud check is added before the payment",
+      "just deploy": {
+        "correct": 60
+      },
+      "start over": {
+        "correct": 15,
+        "repeated an action": 45
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    },
+    "renamed node": {
+      "what": "approve becomes manager_approval",
+      "just deploy": {
+        "correct": 45,
+        "lost an action": 15
+      },
+      "start over": {
+        "correct": 15,
+        "repeated an action": 45
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    },
+    "removed node": {
+      "what": "hold is no longer needed",
+      "just deploy": {
+        "lost an action": 15,
+        "correct": 45
+      },
+      "start over": {
+        "correct": 45,
+        "repeated an action": 15
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    },
+    "renamed state key": {
+      "what": "amount becomes total",
+      "just deploy": {
+        "crashed": 60
+      },
+      "start over": {
+        "correct": 15,
+        "repeated an action": 45
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    },
+    "new state key": {
+      "what": "currency is now required",
+      "just deploy": {
+        "crashed": 60
+      },
+      "start over": {
+        "correct": 15,
+        "repeated an action": 45
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    },
+    "all nodes renamed": {
+      "what": "Every step gets a new name",
+      "just deploy": {
+        "lost an action": 60
+      },
+      "start over": {
+        "correct": 15,
+        "repeated an action": 45
+      },
+      "midrunswap": {
+        "correct": 60
+      }
+    }
+  },
+  "totals": {
+    "just deploy": {
+      "correct": 150,
+      "lost an action": 90,
+      "crashed": 120
+    },
+    "start over": {
+      "correct": 120,
+      "repeated an action": 240
+    },
+    "midrunswap": {
+      "correct": 360
+    }
+  }
+}
