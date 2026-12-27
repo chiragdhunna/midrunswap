@@ -1,0 +1,10 @@
+name = "v2"
+
+[nodes]
+approve = "manager_approval"
+
+[keys]
+amount = "total"
+
+[defaults]
+currency = "INR"
